@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IoCiSono - Seleziona Comune</title>
+    <style>
+        body  {
+            font-family: Arial, sans-serif;
+            background-color: #009F00;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #007bff;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+         .heart {
+            font-size: 50px;
+            color: #007bff;
+            margin-bottom: 10px;
+        }
+
+        label {
+            font-size: 1rem;
+            color: #555;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .support-text {
+            font-size: 1rem;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .content {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            max-width: 600px;
+            margin-top: 20px;
+        }
+
+        .column {
+            width: 100%;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .column h2 {
+            color: #007bff;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .column p {
+            font-size: 1rem;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        select {
+            width: 100%;
+            padding: 10px;
+            font-size: 1rem;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .select-btn {
+            margin-top: 10px;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background-color 0.3s ease;
+        }
+
+        .select-btn:hover {
+            background-color: #0056b3;
+        }
+
+        hr {
+            width: 100%;
+            border: 1px solid #ccc;
+            margin: 20px 0;
+        }
+
+        .next-page-btn {
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .next-page-btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>IoCiSono</h1>
+    <div class="heart">💙</div>
+
+    <p class="support-text">Seleziona il tuo comune di residenza</p>
+
+    <div class="content">
+
+        <div class="column">
+            <h2>Comune</h2>
+            <p>
+                Seleziona il tuo comune di residenza per accedere a risorse e servizi locali.
+            </p>
+
+            <div class="form-group">
+                <label for="comune">Seleziona il Comune:</label>
+                <select id="comune">
+				<option value="">------------------------</option>
+        <option value="Acireale">Acireale</option>
+        <option value="Afragola">Afragola</option>
+        <option value="Agrigento">Agrigento</option>
+<option value="Alessandria">Alessandria</option>
+<option value="Altamura">Altamura</option>
+<option value="Ancona">Ancona</option>
+<option value="Andria">Andria</option>
+<option value="Aosta">Aosta</option>
+<option value="Aprilia">Aprilia</option>
+<option value="Ardea">Ardea</option>    
+<option value="Arezzo">Arezzo</option>
+<option value="Ascoli Piceno">Ascoli Piceno</option>
+<option value="Asti">Asti</option>
+<option value="Avellino">Avellino</option>
+<option value="Bari">Bari</option>
+<option value="Barletta">Barletta</option>
+<option value="Belluno">Belluno</option>
+<option value="Benevento">Benevento</option>
+<option value="Bergamo">Bergamo</option>
+<option value="Biella">Biella</option>
+<option value="Bisceglie">Bisceglie</option>
+<option value="Bitonto">Bitonto</option>
+<option value="Bologna">Bologna</option>
+<option value="Bolzano">Bolzano</option>
+<option value="Brescia">Brescia</option>
+<option value="Brindisi">Brindisi</option>
+<option value="Busto Arsizio">Busto Arsizio</option>
+<option value="Cagliari">Cagliari</option>
+<option value="Caltanissetta">Caltanissetta</option>
+<option value="Campobasso">Campobasso</option>
+<option value="Carpi">Carpi</option>
+<option value="Carrara">Carrara</option>
+<option value="Caserta">Caserta</option>
+<option value="Casoria">Casoria</option>
+<option value="Castellammare di Stabia">Castellammare di Stabia</option>
+<option value="Catania">Catania</option>
+<option value="Catanzaro">Catanzaro</option>
+<option value="Cefalù">Cefalù</option>
+<option value="Cerignola">Cerignola</option>
+<option value="Cesena">Cesena</option>
+<option value="Chieti">Chieti</option>
+<option value="Cinisello Balsamo">Cinisello Balsamo</option>
+<option value="Civita Castellana">Civita Castellana</option>
+<option value="Civitavecchia">Civitavecchia</option>
+<option value="Como">Como</option>
+<option value="Corigliano-Rossano">Corigliano-Rossano</option>
+<option value="Cosenza">Cosenza</option>
+<option value="Cremona">Cremona</option>
+<option value="Crotone">Crotone</option>
+<option value="Cuneo">Cuneo</option>
+<option value="Empoli">Empoli</option>
+<option value="Enna">Enna</option>
+<option value="Faenza">Faenza</option>
+<option value="Fano">Fano</option>
+<option value="Fermo">Fermo</option>
+<option value="Ferrara">Ferrara</option>
+<option value="Firenze">Firenze</option>
+<option value="Fiumicino">Fiumicino</option>
+<option value="Foggia">Foggia</option>
+<option value="Foligno">Foligno</option>
+<option value="Forlì">Forlì</option>
+<option value="Frosinone">Frosinone</option>
+<option value="Gallarate">Gallarate</option>
+<option value="Gela">Gela</option>
+<option value="Genova">Genova</option>
+<option value="Giuliano in Campania">Giuliano in Campania</option>
+<option value="Gorizia">Gorizia</option>
+<option value="Grosseto">Grosseto</option>
+<option value="Guidonia Montecelio">Guidonia Montecelio</option>
+<option value="Imperia">Imperia</option>
+<option value="Isernia">Isernia</option>
+<option value="Lamezia Terme">Lamezia Terme</option>
+<option value="L'Aquila">L'Aquila</option>
+<option value="La Spezia">La Spezia</option>
+<option value="Latina">Latina</option>
+<option value="Lecce">Lecce</option>
+<option value="Legnano">Legnano</option>
+<option value="Lecco">Lecco</option>
+<option value="Livorno">Livorno</option>
+<option value="Lodi">Lodi</option>
+<option value="Lucca">Lucca</option>
+<option value="Macerata">Macerata</option>
+<option value="Manfredonia">Manfredonia</option>
+<option value="Marano di Napoli">Marano di Napoli</option>
+<option value="Marsala">Marsala</option>
+<option value="Mantova">Mantova</option>
+<option value="Massa">Massa</option>
+<option value="Matera">Matera</option>
+<option value="Melfi">Melfi</option>
+<option value="Messina">Messina</option>
+<option value="Milano">Milano</option>
+<option value="Modena">Modena</option>
+<option value="Modica">Modica</option> 
+<option value="Molfetta">Molfetta</option> 
+<option value="Moncalieri">Moncalieri</option>
+<option value="Monza">Monza</option>
+<option value="Napoli">Napoli</option>
+<option value="Novara">Novara</option>
+<option value="Nuoro">Nuoro</option>
+<option value="Olbia">Olbia</option>
+<option value="Oristano">Oristano</option>
+<option value="Padova">Padova</option>
+<option value="Palermo">Palermo</option>
+<option value="Parma">Parma</option>
+<option value="Pavia">Pavia</option>
+<option value="Perugia">Perugia</option>
+<option value="Pesaro">Pesaro</option>
+<option value="Pescara">Pescara</option>
+<option value="Piacenza">Piacenza</option>
+<option value="Pisa">Pisa</option>
+<option value="Pistoia">Pistoia</option>
+<option value="Pordenone">Pordenone</option>
+<option value="Potenza">Potenza</option>
+<option value="Pozzuoli">Pozzuoli</option>
+<option value="Prato">Prato</option>
+<option value="Quartu Sant'Elena">Quartu Sant'Elena</option>
+<option value="Ragusa">Ragusa</option>
+<option value="Ravenna">Ravenna</option>
+<option value="Reggio Calabria">Reggio Calabria</option>
+<option value="Reggio Emilia">Reggio Emilia</option>
+<option value="Rho">Rho</option>
+<option value="Rieti">Rieti</option>
+<option value="Rimini">Rimini</option>
+<option value="Roma">Roma</option> <!-- Comune Roma incluso -->
+<option value="Rovigo">Rovigo</option>
+<option value="Salerno">Salerno</option>
+<option value="Sanremo">Sanremo</option>
+<option value="Sassuolo">Sassuolo</option>  
+<option value="Sassari">Sassari</option>
+<option value="Savona">Savona</option>
+<option value="Sesto San Giovanni">Sesto San Giovanni</option>
+<option value="Siena">Siena</option>
+<option value="Siracusa">Siracusa</option>
+<option value="Sondrio">Sondrio</option>
+<option value="Taranto">Taranto</option>
+<option value="Teramo">Teramo</option>
+<option value="Terni">Terni</option>
+<option value="Torino">Torino</option>
+<option value="Torre del Greco">Torre del Greco</option>
+<option value="Trani">Trani</option>    
+<option value="Trapani">Trapani</option>
+<option value="Trento">Trento</option>
+<option value="Treviso">Treviso</option>
+<option value="Trieste">Trieste</option>
+<option value="Udine">Udine</option>
+<option value="Varese">Varese</option>
+<option value="Velletri">Velletri</option>
+<option value="Venezia">Venezia</option>
+<option value="Verbania">Verbania</option>
+<option value="Vercelli">Vercelli</option>
+<option value="Verona">Verona</option>
+<option value="Viareggio">Viareggio</option>
+<option value="Vibo Valentia">Vibo Valentia</option>
+<option value="Vicenza">Vicenza</option>
+<option value="Vigevano">Vigevano</option>
+<option value="Viterbo">Viterbo</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <button class="select-btn" id="seleziona-comune" onclick="mostraComune()">Seleziona Comune</button>
+            </div>
+        </div>
+
+    </div>
+
+    <hr>
+
+    
+
+    <footer>
+        <p>&copy; 2025 IoCiSono. Tutti i diritti riservati.</p>
+    </footer>
+
+    <script>
+        function mostraComune() {
+            var comune = document.getElementById("comune").value;
+
+            if (comune !== "") {
+                // Crea il link per il comune selezionato (aggiungi la logica per costruire l'URL corretto)
+                var urlComune = comune.toLowerCase() + ".html";  // Il nome della pagina corrispondente al comune (in minuscolo)
+                window.location.href = urlComune;  // Reindirizza alla pagina del comune
+            } else {
+                alert("Per favore, seleziona un comune.");
+            }
+        }
+    </script>
+
+</body>
+</html>

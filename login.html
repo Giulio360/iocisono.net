@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #009F00;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #007bff;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        .heart {
+            font-size: 50px;
+            color: #007bff;
+            margin-bottom: 10px;
+        }
+        .support-text {
+            font-size: 1rem;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .form-container {
+            width: 100%;
+            max-width: 400px;
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            font-size: 1rem;
+            color: #555;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            font-size: 1rem;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background-color: #0056b3;
+        }
+
+        .error {
+            color: red;
+            font-size: 0.9rem;
+        }
+
+        .back-btn {
+            margin-top: 20px;
+            background-color: #40E0D0;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .back-btn:hover {
+            background-color: #0056b3;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>IoCiSono</h1>
+     <div class="heart">💙</div>
+	<p class="support-text"><strong>Supporto per momenti di crisi psicologica</strong></p>
+
+    <div class="form-container">
+        <form id="login-form">
+            
+            <div class="form-group">
+                <label for="email">Indirizzo email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <div id="error-message" class="error"></div>
+
+            <button type="submit" class="submit-btn">Accedi</button>
+        </form>
+		<br>
+		<br>
+
+        <a href="register.html" class="back-btn">Non hai un account? Registrati</a>
+    </div>
+
+    <script>
+        document.getElementById("login-form").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            // Ottieni i valori dai campi del modulo
+            var email = document.getElementById("email").value.trim();
+            var password = document.getElementById("password").value;
+
+            var errorMessage = document.getElementById("error-message");
+
+            // Pulisci eventuali messaggi di errore precedenti
+            errorMessage.innerHTML = "";
+
+            // Verifica se tutti i campi sono riempiti
+            if (!email || !password) {
+                errorMessage.innerHTML = "Tutti i campi sono obbligatori!";
+                return;
+            }
+
+            // Simulazione di un processo di login (ad esempio, verifica con un server)
+            // In un'applicazione reale, qui invieresti i dati al server per la verifica
+            console.log("Login effettuato con successo!");
+
+            // Se il login è riuscito, redirigi l'utente alla home page o altra pagina
+            // Successo: per ora simuliamo un login corretto
+            window.location.href = "home.html"; // Modifica con il percorso della tua home page
+        });
+    </script>
+
+</body>
+</html>
